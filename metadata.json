@@ -1,0 +1,6 @@
+{
+  "name": "Cheshta Patidar — 3D LinkedIn Portfolio",
+  "description": "An interactive 3D spatial portfolio crafted for LinkedIn, featuring a sculpted studio monolith, clickable career and project pavilions, and live profile customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
